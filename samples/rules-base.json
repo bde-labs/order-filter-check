@@ -1,0 +1,62 @@
+{
+  "timezone": "ignored",
+  "symbols": [
+    {
+      "symbol": "AAAZZZ",
+      "status": "ignored",
+      "filters": [
+        {
+          "filterType": "PRICE_FILTER",
+          "minPrice": "1.00",
+          "maxPrice": "100.00",
+          "tickSize": "0.01"
+        },
+        {
+          "filterType": "LOT_SIZE",
+          "minQty": "1.000",
+          "maxQty": "100.000",
+          "stepSize": "0.001"
+        },
+        {
+          "filterType": "MARKET_LOT_SIZE",
+          "minQty": "0.01",
+          "maxQty": "50.000",
+          "stepSize": "0.01"
+        },
+        {
+          "filterType": "NOTIONAL",
+          "minNotional": "10.00",
+          "maxNotional": "1000.00",
+          "applyMinToMarket": false,
+          "applyMaxToMarket": false
+        },
+        {
+          "filterType": "PERCENT_PRICE",
+          "multiplierUp": "1.3000",
+          "multiplierDown": "0.7000"
+        }
+      ]
+    },
+    {
+      "symbol": "BBBZZZ",
+      "filters": [
+        {
+          "filterType": "PRICE_FILTER",
+          "minPrice": "1.00",
+          "maxPrice": "100.00",
+          "tickSize": "0.01"
+        },
+        {
+          "filterType": "LOT_SIZE",
+          "minQty": "1.000",
+          "maxQty": "100.000",
+          "stepSize": "0.001"
+        },
+        {
+          "filterType": "MIN_NOTIONAL",
+          "minNotional": "5.00"
+        }
+      ]
+    }
+  ]
+}
