@@ -1,0 +1,26 @@
+{
+  "symbols": [
+    {
+      "symbol": "AAAZZZ",
+      "filters": [
+        {
+          "filterType": "PRICE_FILTER",
+          "minPrice": "1.00",
+          "maxPrice": "100.00",
+          "tickSize": "0"
+        },
+        {
+          "filterType": "LOT_SIZE",
+          "minQty": "1.000",
+          "maxQty": "100.000",
+          "stepSize": "0.001"
+        },
+        {
+          "filterType": "NOTIONAL",
+          "minNotional": "10.00",
+          "maxNotional": "1000.00"
+        }
+      ]
+    }
+  ]
+}
